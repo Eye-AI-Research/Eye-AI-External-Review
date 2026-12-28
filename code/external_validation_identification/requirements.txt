@@ -1,0 +1,5 @@
+-r ../Screen/requirements.txt
+docling==2.70.0
+pillow>=11,<13
+requests>=2.32,<3
+dashscope==1.25.13

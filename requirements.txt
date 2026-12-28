@@ -1,0 +1,4 @@
+# Python 3.13.3. For a single module, install its own requirements.txt.
+-r code/Screen/requirements.txt
+-r code/external_validation_identification/requirements.txt
+-r code/Analysis/requirements.txt

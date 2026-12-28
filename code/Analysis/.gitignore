@@ -1,0 +1,28 @@
+# Python caches and build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Local / private input data and generated outputs (never commit real study data)
+data/
+private/
+outputs/
+results/
+*.xlsx
+*.xls
+*.csv
+*.docx
+*.doc
+*.pdf
+*.png
+*.svg
+
+# 保留仓库内置的纯合成示例数据与说明文档
+!example/
+!example/README.md
+!example/*.xlsx
+!example/audit_labels/
+!example/audit_labels/*.xlsx
+~$*
